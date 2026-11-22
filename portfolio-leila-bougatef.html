@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leila Bougatef – Ingénieure Génie Logiciel · Full Stack & IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eef2f1;--surface:#fff;--ink:#10242a;--muted:#4d6269;--line:#cfdad8;--accent:#2447d6;--accent-ink:#fff;--soft:#dfe7ff;--sand:#ebe3cc;
+--h:'Bricolage Grotesque','Trebuchet MS',sans-serif;--b:'DM Sans','Segoe UI',sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a1e;--surface:#15262c;--ink:#e8f0ef;--muted:#9bb0b5;--line:#264047;--accent:#8aa4ff;--accent-ink:#0e1a1e;--soft:#1c2c55;--sand:#2a2b22}}
+:root[data-theme="dark"]{--bg:#0e1a1e;--surface:#15262c;--ink:#e8f0ef;--muted:#9bb0b5;--line:#264047;--accent:#8aa4ff;--accent-ink:#0e1a1e;--soft:#1c2c55;--sand:#2a2b22}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--b)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:56px;overflow-x:auto}
+.nav b{font:800 1.05rem var(--h);white-space:nowrap}
+.nav nav{display:flex;gap:18px;font-size:.95rem;white-space:nowrap}
+.nav nav a{text-decoration:none;color:var(--muted)}.nav nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--h);line-height:1.1;margin:0}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.6rem);font-weight:800;letter-spacing:-.03em}
+.hero .role{font:500 1.25rem var(--h);color:var(--accent);margin:16px 0 18px}
+.hero p{max-width:34em;color:var(--muted);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}.btn.s{color:var(--ink);border-color:var(--line)}
+.pipe{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pipe small{display:block;color:var(--muted);margin-bottom:14px;font-size:.9rem}
+.pipe ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pipe li{position:relative;padding:10px 14px;margin-left:18px;border-left:3px solid var(--line);font-weight:500}
+.pipe li span{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.pipe li::before{content:"";position:absolute;left:-10px;top:17px;width:17px;height:17px;border-radius:50%;background:var(--surface);border:3px solid var(--line)}
+.pipe li{animation:lit 6s infinite}
+.pipe li:nth-child(1){--d:0s}.pipe li:nth-child(2){--d:1.2s}.pipe li:nth-child(3){--d:2.4s}.pipe li:nth-child(4){--d:3.6s}
+.pipe li::before{animation:dot 6s infinite;animation-delay:var(--d)}
+@keyframes dot{0%,4%{background:var(--surface);border-color:var(--line)}8%,30%{background:var(--accent);border-color:var(--accent)}40%,100%{background:var(--surface);border-color:var(--line)}}
+@media (prefers-reduced-motion:reduce){.pipe li::before{animation:none}.pipe li{animation:none}html{scroll-behavior:auto}}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:28px;letter-spacing:-.02em}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.tag{display:inline-block;font-size:.8rem;font-weight:500;background:var(--soft);padding:2px 10px;border-radius:99px;margin:10px 6px 0 0}
+.status{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.card ul{margin:10px 0 0;padding-left:1.1em;color:var(--muted)}
+.feat{grid-column:1/-1;background:var(--sand);border-color:transparent}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.about p{margin:0 0 14px;max-width:36em}
+.facts{display:grid;gap:12px;align-content:start}
+.facts div{border-left:3px solid var(--accent);padding-left:14px}
+.facts b{display:block;font-family:var(--h)}
+.skill h3{font-size:1.05rem}.skill p{margin:8px 0 0;color:var(--muted);font-size:.97rem}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-9px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--accent)}
+.tl time{font-size:.88rem;color:var(--muted)}.tl b{font-family:var(--h);font-size:1.1rem;display:block}
+.tl span{color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.cols h3{font-size:1.4rem;margin-bottom:18px}
+.contact{background:var(--ink);color:var(--bg);border-radius:16px;padding:40px;display:grid;gap:10px}
+.contact h2{margin:0 0 6px;color:var(--bg)}
+.contact a{color:var(--bg);font-weight:500}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+@media (max-width:820px){.hero,.about,.cols,.g2,.g3{grid-template-columns:1fr}.hero{padding-top:44px}.contact{padding:26px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><b>Leila Bougatef</b>
+<nav><a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>Leila Bougatef</h1>
+<div class="role">Élève ingénieure en Génie Logiciel · Full Stack & IA</div>
+<p>Je conçois des applications web et mobiles, et des assistants d’IA qui s’appuient sur des documents réels (RAG, agents). Je cherche un stage de fin d’études (PFE) de 3 à 6 mois.</p>
+<div class="btns"><a class="btn p" href="#projets">Voir mes projets</a><a class="btn s" href="#contact">Me contacter</a></div>
+</div>
+<div class="pipe" aria-label="Schéma d’un pipeline RAG">
+<small>Ce que je construis : un assistant RAG</small>
+<ol>
+<li>Documents & Web<span>PDF, arXiv, recherche Tavily</span></li>
+<li>Recherche sémantique<span>Embeddings dans ChromaDB</span></li>
+<li>Agent LangGraph<span>Choisit la source et l’outil</span></li>
+<li>Réponse contextualisée<span>Générée par un LLM, avec ses sources</span></li>
+</ol>
+</div>
+</div>
+
+<section id="profil"><div class="wrap" style="padding:0"><h2>Profil</h2>
+<div class="about">
+<div>
+<p>Je suis en 3<sup>e</sup> année du cycle ingénieur en Génie Logiciel à l’ESSAT de Gabès. Avant cela, j’ai obtenu un Master professionnel en Systèmes Embarqués et une Licence appliquée en Informatique Industrielle.</p>
+<p>Ce double parcours me permet de relier le logiciel au matériel : capteurs, automates, applications mobiles, puis aujourd’hui données et intelligence artificielle.</p>
+</div>
+<div class="facts">
+<div><b>Recherche</b>Un PFE de 3 à 6 mois en développement Full Stack, IA ou Big Data</div>
+<div><b>Formation</b>Cycle ingénieur, ESSAT Gabès, depuis septembre 2025</div>
+<div><b>Langues</b>Arabe (langue maternelle), français, anglais</div>
+<div><b>Lieu</b>Gabès, Tunisie</div>
+</div></div></div></section>
+
+<section id="projets"><div class="wrap" style="padding:0"><h2>Projets</h2>
+<div class="grid g2">
+<article class="card feat"><div class="status">Projet académique · en cours</div>
+<h3>AI Research Assistant – Agentic RAG</h3>
+<p style="margin:0;max-width:46em">Un assistant de recherche documentaire qui combine RAG et agents autonomes. Il cherche dans une base de documents, sur le Web et dans des publications scientifiques, puis rédige une réponse contextualisée.</p>
+<span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span><span class="tag">Hugging Face</span><span class="tag">Groq</span><span class="tag">Tavily</span><span class="tag">arXiv</span><span class="tag">Streamlit</span></article>
+
+<article class="card"><div class="status">Projet académique · en cours</div>
+<h3>Smart Transport – Taxi & Bus</h3>
+<p style="margin:0">Une solution de transport intelligent en quatre applications : Client, Chauffeur Taxi, Chauffeur Bus et Administration Web.</p>
+<ul><li>Applications mobiles en Flutter</li><li>Backend Flask, SQLAlchemy et MySQL</li><li>API REST et géolocalisation GPS</li></ul>
+<span class="tag">Flutter</span><span class="tag">Flask</span><span class="tag">MySQL</span></article>
+
+<article class="card"><div class="status">Projet académique · en cours</div>
+<h3>Assistant intelligent de documents</h3>
+<p style="margin:0">Un assistant conversationnel pour interroger des documents PDF en langage naturel, grâce à une architecture RAG.</p>
+<span class="tag">Gemini</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span><span class="tag">Streamlit</span><span class="tag">PyPDF</span></article>
+
+<article class="card"><div class="status">Projet académique · en cours</div>
+<h3>Pipeline Lakehouse – architecture Médaillon</h3>
+<p style="margin:0">Un pipeline de traitement de données organisé en couches Bronze, Silver et Gold, avec transformation et structuration des données.</p>
+<span class="tag">PySpark</span><span class="tag">Parquet</span><span class="tag">Apache Iceberg</span></article>
+
+<article class="card"><div class="status">2019 – 2020 · Université de Gabès, ISIMG</div>
+<h3>Fauteuil roulant intelligent</h3>
+<p style="margin:0">Un fauteuil piloté selon deux modes de commande, avec une application Android pour le contrôler.</p>
+<span class="tag">Android</span><span class="tag">Embarqué</span></article>
+
+<article class="card"><div class="status">Mars – juin 2017 · Université de Gabès, ISIMG</div>
+<h3>Ascenseur à 4 étages</h3>
+<p style="margin:0">Un système de commande et de supervision d’un ascenseur, programmé sur un automate Siemens.</p>
+<span class="tag">Siemens</span><span class="tag">TIA Portal</span></article>
+</div></div></section>
+
+<section id="competences"><div class="wrap" style="padding:0"><h2>Compétences</h2>
+<div class="grid g3">
+<div class="card skill"><h3>Intelligence artificielle</h3><p>Machine Learning, Deep Learning, NLP, LLM, RAG, LangChain, LangGraph, ChromaDB, Hugging Face, APIs Gemini et Claude</p></div>
+<div class="card skill"><h3>Web et mobile</h3><p>React.js, Node.js, Express.js, Flask, Spring Boot, Flutter, API REST, HTML5, CSS3, Bootstrap</p></div>
+<div class="card skill"><h3>Big Data et bases de données</h3><p>Apache Spark (PySpark), Apache Kafka, ETL, Parquet, Apache Iceberg, architecture Médaillon, MySQL, PostgreSQL, MongoDB, Oracle</p></div>
+<div class="card skill"><h3>Langages</h3><p>Python, Java, JavaScript, Dart, SQL, C, C++, PHP</p></div>
+<div class="card skill"><h3>DevOps et systèmes</h3><p>Docker, Linux (Ubuntu), Git, GitHub</p></div>
+<div class="card skill"><h3>IoT, conception et outils</h3><p>Capteurs, Siemens TIA Portal, UML, StarUML, Agile, Scrum, Postman, Jira, Trello, VS Code, IntelliJ IDEA, PyCharm</p></div>
+</div></div></section>
+
+<section id="parcours"><div class="wrap" style="padding:0"><h2>Parcours</h2>
+<div class="cols">
+<div><h3>Formation</h3>
+<ul class="tl">
+<li><time>Depuis septembre 2025</time><b>Cycle ingénieur en Génie Logiciel</b><span>ESSAT, Gabès · développement Full Stack, IA, Big Data, systèmes distribués, DevOps</span></li>
+<li><time>2017 – 2020</time><b>Master professionnel en Systèmes Embarqués</b><span>ISIMG, Université de Gabès</span></li>
+<li><time>2014 – 2017</time><b>Licence appliquée en Informatique Industrielle</b><span>ISIMG · systèmes de communication et multimédia</span></li>
+<li><time>2010 – 2014</time><b>Baccalauréat en Informatique</b><span>Lycée de Manara, Gabès</span></li>
+<li><time>Juin 2025</time><b>Full Stack Development</b><span>GoMyCode</span></li>
+<li><time>Octobre 2026</time><b>Generative AI Foundations</b><span>Certipole</span></li>
+</ul></div>
+<div><h3>Expérience</h3>
+<ul class="tl">
+<li><time>Février – octobre 2021</time><b>Enseignante vacataire, IMSET</b><span>Cours, TP et TD : conception des systèmes d’information, initiation à l’informatique, C2i</span></li>
+<li><time>Juin – juillet 2016</time><b>Stages, Tunisie Telecom Gabès</b><span>Maintenance et dépannage, découverte de l’installation d’équipements de courant faible, assistance technique de premier niveau</span></li>
+</ul></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap" style="padding:0">
+<div class="contact"><h2>Parlons de votre stage PFE</h2>
+<div>E-mail : <a href="mailto:leilabougatefmaster@gmail.com">leilabougatefmaster@gmail.com</a></div>
+<div>Téléphone : <a href="tel:+21620288855">+216 20 288 855</a></div>
+<div>LinkedIn : <a href="https://linkedin.com/in/leila-bougatef-41a8a720b" target="_blank" rel="noopener">linkedin.com/in/leila-bougatef-41a8a720b</a></div>
+<div>GitHub : <a href="https://github.com/leila-BG" target="_blank" rel="noopener">github.com/leila-BG</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Leila Bougatef · Gabès, Tunisie</div></footer>
+</body>
+</html>
